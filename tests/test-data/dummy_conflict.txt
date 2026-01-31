@@ -1,0 +1,7 @@
+This is normal code.
+<<<<<<< HEAD
+print("Hello from Master Branch")
+=======
+print("Hello from Feature Branch")
+>>>>>>> feature-login
+This is more normal code.

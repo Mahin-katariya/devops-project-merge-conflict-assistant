@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  resolver-app:
+    build: 
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile
+    volumes:
+      - ./tests/test-data:/data  # Mount test data into the container
+    command: ["/data/dummy_conflict.txt"]
